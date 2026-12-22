@@ -1,0 +1,18 @@
+{
+  "name": "orvexa-innovations-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Corporate website for ORVEXA INNOVATIONS — Building What's Next.",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/build.mjs && node scripts/serve.mjs",
+    "serve": "node scripts/serve.mjs",
+    "check": "node scripts/build.mjs && node scripts/check.mjs",
+    "optimize-images": "node scripts/optimize-images.mjs"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.0"
+  }
+}
